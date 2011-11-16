@@ -1,0 +1,6 @@
+= ibus-hangul ==
+
+ibus-hangul은 ibus로 한글을 입력할 수 있도록 해주는 [http://code.google.com/p/libhangul/ libhangul]로 구현된 입력 엔진입니다.
+
+== 기능 ==
+두벌식, 세벌식최종, 세벌식390 등을 지원합니다
