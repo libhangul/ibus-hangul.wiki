@@ -1,6 +1,23 @@
-= ibus-hangul ==
+== ibus-hangul ==
+ibus-hangul은 [http://code.google.com/p/ibus/ ibus]로 한글을 입력할 수 있도록 해주는 [http://code.google.com/p/libhangul/ libhangul]로 구현된 입력 엔진입니다.
+프로젝트 페이지는 [http://code.google.com/p/ibus/ ibus]와 공유하고 있습니다.
 
-ibus-hangul은 ibus로 한글을 입력할 수 있도록 해주는 [http://code.google.com/p/libhangul/ libhangul]로 구현된 입력 엔진입니다.
+http://code.google.com/p/ibus/
 
-== 기능 ==
+=== 기능 ===
 두벌식, 세벌식최종, 세벌식390 등을 지원합니다
+
+=== 빌드 ===
+개발에 관심을 가진 분들이 아니라면, 가급적 배포판에서 제공하는 바이너리를 설치하시기 바랍니다.
+
+빌드하기 위해서는 [http://code.google.com/p/libhangul/ libhangul]이 필요합니다. [http://code.google.com/p/libhangul/ libhangul]의 소스는 [http://code.google.com/p/libhangul/downloads/list 여기]에서 받으실 수 있습니다. 또는 배포판에서 제공하는 [http://code.google.com/p/libhangul/ libhangul]의 개발 패키지를 설치하셔도 됩니다. 데비안의 경우 패키지 이름은 [http://packages.debian.org/sid/libhangul-dev libhangul-dev] 입니다.
+
+autotools로 패키징하여 배포하고 있으므로 일반적인 GNU 패키지와 같은 방법으로 빌드하실 수 있습니다.
+ $ ./configure
+ $ make
+ # make install
+
+=== 참조 ===
+* libhangul: http://code.google.com/p/libhangul/
+* imhagul - GTK 입력 모듈: http://code.google.com/p/imhangul/
+* nabi - 한국어 XIM: http://kldp.net/projects/nabi/
