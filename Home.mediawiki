@@ -13,6 +13,7 @@ http://code.google.com/p/ibus/
 빌드하기 위해서는 [http://code.google.com/p/libhangul/ libhangul]이 필요합니다. [http://code.google.com/p/libhangul/ libhangul]의 소스는 [http://code.google.com/p/libhangul/downloads/list 여기]에서 받으실 수 있습니다. 또는 배포판에서 제공하는 [http://code.google.com/p/libhangul/ libhangul]의 개발 패키지를 설치하셔도 됩니다. 데비안의 경우 패키지 이름은 [http://packages.debian.org/sid/libhangul-dev libhangul-dev] 입니다.
 
 autotools로 패키징하여 배포하고 있으므로 일반적인 GNU 패키지와 같은 방법으로 빌드하실 수 있습니다.
+
  $ ./configure
  $ make
  # make install
