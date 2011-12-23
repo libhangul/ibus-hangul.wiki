@@ -5,7 +5,11 @@ ibus-hangul은 [http://code.google.com/p/ibus/ ibus]로 한글을 입력할 수 
 http://code.google.com/p/ibus/
 
 === 기능 ===
-두벌식, 세벌식최종, 세벌식390 등을 지원합니다
+[http://libhangul.googlecode.com/git/doc/html/group__hangulkeyboards.html#layout_2 두벌식],
+[http://libhangul.googlecode.com/git/doc/html/group__hangulkeyboards.html#layout_3f 세벌식최종],
+[http://libhangul.googlecode.com/git/doc/html/group__hangulkeyboards.html#layout_390 세벌식390] 등을 지원합니다.
+
+지원하는 자판에 대한 자세한 내용은 [http://libhangul.googlecode.com/git/doc/html/group__hangulkeyboards.html libhangul의 한글 자판] 문서를 참조하시기 바랍니다.
 
 === 빌드 ===
 개발에 관심을 가진 분들이 아니라면, 가급적 배포판에서 제공하는 바이너리를 설치하시기 바랍니다.
@@ -21,4 +25,4 @@ autotools로 패키징하여 배포하고 있으므로 일반적인 GNU 패키�
 === 참조 ===
 * libhangul: http://code.google.com/p/libhangul/
 * imhagul - GTK 입력 모듈: http://code.google.com/p/imhangul/
-* nabi - 한국어 XIM: http://kldp.net/projects/nabi/
+* nabi - 한국어 XIM: http://code.google.com/p/nabi/
